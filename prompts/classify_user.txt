@@ -1,0 +1,13 @@
+Classify the following research paper using the allowed taxonomy.
+
+PAPER TITLE:
+{{TITLE}}
+
+KEYWORDS:
+{{KEYWORDS}}
+
+ABSTRACT:
+{{ABSTRACT}}
+
+Follow the system instructions carefully.
+Return only the required JSON output.

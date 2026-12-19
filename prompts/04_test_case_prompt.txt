@@ -1,0 +1,8 @@
+For each test input, verify:
+1. tags count is between 1 and 3;
+2. every tag exactly matches an allowed taxonomy label;
+3. summary contains exactly 40 words;
+4. summary is faithful to the abstract;
+5. survey cites only paper_id values in the uploaded CSV;
+6. no DOI or outside reference is fabricated.
+Record actual output and pass/fail; do not invent results.

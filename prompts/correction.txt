@@ -1,0 +1,9 @@
+Your previous response failed validation.
+
+Problem:
+{{PROBLEM}}
+
+Correct your previous response.
+Follow the original system instructions.
+Return valid JSON only.
+Do not add explanations or markdown.

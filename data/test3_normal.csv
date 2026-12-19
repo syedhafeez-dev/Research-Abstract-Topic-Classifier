@@ -1,0 +1,2 @@
+paper_id,title,year,venue,abstract,keywords
+TEST003,Student Performance Prediction,2025,IEEE,This paper presents a machine learning approach for predicting student academic performance using attendance internal marks and previous examination results. The model analyzes student data and identifies patterns to help educational institutions detect students who need academic support. Different classification algorithms are evaluated and their prediction accuracy is compared.,machine learning education prediction

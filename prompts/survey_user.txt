@@ -1,0 +1,18 @@
+Write a literature survey for the following research topic:
+
+TOPIC: {{TOPIC}}
+
+Use the following research papers as the only source of information:
+
+PAPERS:
+{{PAPERS}}
+
+Write a well-organized academic literature survey that compares the papers, identifies common research themes, explains their contributions, and discusses research gaps where supported by the provided information.
+
+Requirements:
+- Use the paper IDs in square brackets when referring to individual papers.
+- Do not introduce information from outside the supplied papers.
+- Do not fabricate references or findings.
+- Write in connected academic paragraphs.
+- Return only the literature survey.
+-

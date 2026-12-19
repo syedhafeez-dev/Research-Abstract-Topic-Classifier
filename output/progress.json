@@ -1,0 +1,443 @@
+{
+ "records": {
+  "P001": {
+   "sig": "e28a3792164defed",
+   "tags": [
+    "Machine Learning Methods",
+    "AI Ethics and Fairness"
+   ],
+   "summary": "This study examines artificial intelligence methods for decision support in complex information systems. It compares model-assisted workflows with conventional approaches, evaluates reliability using a structured dataset, and discusses transparency, efficiency, and responsible deployment. The analysis highlights reproducibility and recommends comparison."
+  },
+  "P002": {
+   "sig": "7383e3685fa80460",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This paper investigates machine learning methods for predictive analysis using data. It compares model behaviour across evaluation settings, reports the importance of data quality and validation, and discusses limitations affecting generalization. The analysis highlights reproducibility and recommends comparison across datasets."
+  },
+  "P003": {
+   "sig": "8c304a74db8320aa",
+   "tags": [
+    "Natural Language Processing"
+   ],
+   "summary": "This research explores natural language processing techniques for extracting meaning from text collections. It evaluates text representation and classification workflows, considers ambiguity and context, and discusses how language technology information access analysis. The analysis highlights reproducibility and comparison across datasets."
+  },
+  "P004": {
+   "sig": "3b6ca993644217c0",
+   "tags": [
+    "Security and Privacy"
+   ],
+   "summary": "This study analyses cybersecurity practices for identifying and reducing risks in digital systems. It examines threat indicators, protective controls, and evaluation procedures, discussing usability, privacy, and continuous monitoring in changing environments. The analysis highlights reproducibility and recommends comparison across datasets."
+  },
+  "P005": {
+   "sig": "f3124ae7486474d3",
+   "tags": [
+    "Healthcare and Biomedical AI"
+   ],
+   "summary": "This paper explores methods for supporting healthcare research and information management. It considers data quality, interpretation, and evaluation with anonymized or synthetic records, emphasizing computational outputs should support replace judgement. The analysis highlights reproducibility and recommends comparison across carefully datasets."
+  },
+  "P006": {
+   "sig": "9e188674ce5e69a1",
+   "tags": [
+    "Data Mining and Recommender Systems"
+   ],
+   "summary": "This study examines environmental data analysis to understand climate patterns, covering data collection, temporal variation, uncertainty, and communication methods. It emphasizes transparent analysis, reproducibility, and careful comparison across observational datasets, noting limits of drawn conclusions in future research efforts globally."
+  },
+  "P007": {
+   "sig": "c84f6620c14e270a",
+   "tags": [
+    "Machine Learning Methods",
+    "AI Ethics and Fairness"
+   ],
+   "summary": "This study examines AI methods for decision support in complex information systems, comparing model-assisted workflows with conventional approaches. It evaluates reliability using a structured dataset and discusses transparency, efficiency, and responsible deployment as a methodological demonstration of AI research study."
+  },
+  "P008": {
+   "sig": "178f9ba8987bd56b",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This study examines machine learning methods for predictive analysis with structured data, comparing model behavior across evaluation settings, highlighting data quality and validation importance, and discussing limitations affecting generalization to new observations, serving as a methodological demonstration for future research."
+  },
+  "P009": {
+   "sig": "2c4dc84466caa74c",
+   "tags": [
+    "Natural Language Processing"
+   ],
+   "summary": "This research explores natural language processing techniques for extracting meaning from text collections. It evaluates text representation and classification workflows, considers ambiguity and context, and discusses how language technology can support information access and analysis in modern digital environments today."
+  },
+  "P010": {
+   "sig": "f523b433f47259f5",
+   "tags": [
+    "Security and Privacy"
+   ],
+   "summary": "This study analyses cybersecurity practices for identifying and reducing risks in digital systems. It examines threat indicators, protective controls, and evaluation procedures, while discussing usability, privacy, and the need for continuous monitoring in changing environments to ensure system resilience daily."
+  },
+  "P011": {
+   "sig": "bc4b77515291f3b1",
+   "tags": [
+    "Healthcare and Biomedical AI",
+    "Machine Learning Methods"
+   ],
+   "summary": "This study examines data-driven methods for healthcare research and clinical information management, addressing data quality, responsible interpretation, and evaluation using anonymized or synthetic records. It emphasizes computational outputs should support, not replace, professional judgment in clinical practice settings to ensure."
+  },
+  "P012": {
+   "sig": "426e5e0a5aad46d5",
+   "tags": [
+    "Data Mining and Recommender Systems"
+   ],
+   "summary": "This study analyzes environmental data to uncover climate patterns, focusing on data collection, temporal changes, uncertainty, and transparent communication of results, emphasizing methodological demonstration rather than universal claims. The approach highlights limitations of observational datasets and encourages future studies globally."
+  },
+  "P013": {
+   "sig": "b7f9b0e39edbd387",
+   "tags": [
+    "Machine Learning Methods",
+    "AI Ethics and Fairness"
+   ],
+   "summary": "This study examines AI methods for decision support in information systems. Researchers compare model-assisted workflows with conventional approaches, evaluate reliability using a dataset, and discuss transparency, efficiency, and deployment. The paper identifies limitations related to sampling, measurement, and significant interpretation."
+  },
+  "P014": {
+   "sig": "8d2312e1d30c1fb2",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This paper investigates machine learning methods for predictive analysis using structured experimental data. It compares model behaviour across evaluation settings, reports the importance of data quality and validation, and discusses limitations that affect generalization to new observations in future studies."
+  },
+  "P015": {
+   "sig": "abe3af518b26021f",
+   "tags": [
+    "Natural Language Processing"
+   ],
+   "summary": "This research explores language processing extracting meaning from text collections. It evaluates text representation and classification workflows, considers ambiguity and context, and discusses technology can support information access and analysis. The paper identifies limitations related to sampling, measurement, and interpretation."
+  },
+  "P016": {
+   "sig": "96b02668b6e152c9",
+   "tags": [
+    "Security and Privacy"
+   ],
+   "summary": "This study analyses cybersecurity practices for identifying and reducing risks in digital systems. It examines threat indicators, protective controls, and evaluation procedures, while discussing usability, privacy, and the need for monitoring in environments. The paper identifies limitations related to sampling."
+  },
+  "P017": {
+   "sig": "3a27afff7734c6ce",
+   "tags": [
+    "Healthcare and Biomedical AI",
+    "Machine Learning Methods"
+   ],
+   "summary": "This paper explores data-driven methods for supporting healthcare research and clinical information management. It considers data quality, responsible interpretation, and evaluation with anonymized or synthetic records, emphasizing computational outputs should support rather than replace professional judgement in clinical practice settings."
+  },
+  "P018": {
+   "sig": "d7bf87fd70f3cc62",
+   "tags": [
+    "Data Mining and Recommender Systems"
+   ],
+   "summary": "The study analyzes environmental data to understand climate patterns, covering data collection, temporal variation, uncertainty, and communication of findings. It highlights limitations from sampling, measurement, and interpretation, emphasizing transparent analysis and cautious conclusions from observational datasets for future research efforts."
+  },
+  "P020": {
+   "sig": "52ce14a9aed27d56",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This paper investigates machine learning methods for predictive analysis using structured experimental data. It compares model behaviour across evaluation settings, reports the importance of data quality and validation, and discusses limitations affecting generalization to new observations. Transparent reporting is emphasized."
+  },
+  "P019": {
+   "sig": "961e76a474bf87f5",
+   "tags": [
+    "Machine Learning Methods",
+    "AI Ethics and Fairness"
+   ],
+   "summary": "This study examines artificial intelligence methods for decision support in complex information systems, comparing model-assisted workflows with conventional approaches, evaluating reliability with a structured dataset, and discussing transparency, efficiency, and responsible deployment, emphasizing transparent reporting and future validation for future."
+  },
+  "P021": {
+   "sig": "cca4448029515ad6",
+   "tags": [
+    "Natural Language Processing"
+   ],
+   "summary": "This research explores natural language processing techniques for extracting meaning from text collections. It evaluates text representation and classification workflows, considers ambiguity and context, and discusses how language technology supports information access and analysis. The discussion emphasizes reporting and validation."
+  },
+  "P022": {
+   "sig": "a3ba4f83b2dfcf7d",
+   "tags": [
+    "Security and Privacy"
+   ],
+   "summary": "This study analyzes cybersecurity practices for identifying and reducing risks in digital systems. It examines threat indicators, protective controls, and evaluation procedures, while discussing usability, privacy, and the need for monitoring in changing environments. The discussion emphasizes reporting and validation."
+  },
+  "P023": {
+   "sig": "c427a78d0a195044",
+   "tags": [
+    "Healthcare and Biomedical AI"
+   ],
+   "summary": "This paper explores data-driven methods for supporting healthcare research and clinical information management. It considers data quality, responsible interpretation, and evaluation with anonymized or synthetic records, emphasizing computational outputs should support rather than replace professional judgement in clinical practice settings."
+  },
+  "P024": {
+   "sig": "110e6540bd3d6e39",
+   "tags": [
+    "Data Mining and Recommender Systems"
+   ],
+   "summary": "The study analyzes environmental data to understand climate patterns, covering data collection, temporal variation, uncertainty, and communication methods. It stresses transparent analysis, acknowledges observational limits, and calls for further validation in future research to improve understanding of climate change impacts."
+  },
+  "P025": {
+   "sig": "fe24811634192cdc",
+   "tags": [
+    "Machine Learning Methods",
+    "AI Ethics and Fairness"
+   ],
+   "summary": "The study examines artificial intelligence methods for decision support in complex information systems, comparing model-assisted workflows with conventional approaches, evaluating reliability with a structured dataset, and discussing transparency, efficiency, and responsible deployment within the defined workflow for future research applications."
+  },
+  "P026": {
+   "sig": "fc8f22127a124aba",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This paper investigates machine learning methods for predictive analysis using structured experimental data. It compares model behaviour across evaluation settings, reports the importance of data quality and validation, and discusses limitations that affect generalization to new observations in future scenarios."
+  },
+  "P027": {
+   "sig": "1881c848f5393ba8",
+   "tags": [
+    "Natural Language Processing"
+   ],
+   "summary": "This study investigates natural language processing methods for extracting meaning from text collections, evaluating text representation and classification workflows, addressing ambiguity and context, discussing how language technology can support information access and analysis within a comprehensive systematic evaluation rigorous workflow."
+  },
+  "P028": {
+   "sig": "5ec8c5adebc04e4e",
+   "tags": [
+    "Security and Privacy"
+   ],
+   "summary": "This study analyses cybersecurity practices for identifying and reducing risks in digital systems. It examines threat indicators, protective controls, and evaluation procedures, while discussing usability, privacy, and the need for continuous monitoring in changing environments to ensure system resilience daily."
+  },
+  "P029": {
+   "sig": "ba01d4ac4cf864c7",
+   "tags": [
+    "Healthcare and Biomedical AI"
+   ],
+   "summary": "This paper explores data-driven methods for supporting healthcare research and clinical information management, focusing on data quality, responsible interpretation, and evaluation with anonymized or synthetic records, emphasizing that computational outputs should support rather than replace professional judgement in clinical practice."
+  },
+  "P030": {
+   "sig": "b6b237c779c7ebef",
+   "tags": [
+    "Data Mining and Recommender Systems"
+   ],
+   "summary": "This study analyzes environmental data to understand climate patterns, covering data collection, temporal variation, uncertainty, and communication methods. It emphasizes transparent analysis and acknowledges limits of conclusions from observational datasets, following a defined workflow within the study scope and reporting."
+  },
+  "P031": {
+   "sig": "4164845145792dcd",
+   "tags": [
+    "Machine Learning Methods",
+    "AI Ethics and Fairness"
+   ],
+   "summary": "This study examines artificial intelligence methods for decision support in complex information systems, comparing model-assisted workflows with conventional approaches, evaluating reliability with a structured dataset, and discussing transparency, efficiency, responsible deployment, reproducibility, and careful dataset comparison for future research efforts."
+  },
+  "P032": {
+   "sig": "209ab2c598d309c9",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This paper investigates machine learning methods for predictive analysis using experimental data. It compares model behaviour across evaluation settings, reports data quality, and discusses limitations affecting generalization to new observations. The analysis recommends careful comparison across datasets for future research."
+  },
+  "P033": {
+   "sig": "87305e31e4e20597",
+   "tags": [
+    "Natural Language Processing"
+   ],
+   "summary": "This research explores NLP techniques for extracting meaning from text collections. It evaluates text representation and classification workflows, considers ambiguity and context, and discusses how technology supports information access and analysis. The analysis highlights reproducibility and recommends comparison across datasets."
+  },
+  "P034": {
+   "sig": "71d01c21ac1e6041",
+   "tags": [
+    "Security and Privacy"
+   ],
+   "summary": "This study analyses cybersecurity practices for identifying and reducing risks in digital systems. It examines threat indicators, protective controls, and evaluation procedures, while discussing usability, privacy, and the need for monitoring in environments. The analysis highlights reproducibility and recommends comparison."
+  },
+  "P035": {
+   "sig": "cd037b4778811cbf",
+   "tags": [
+    "Healthcare and Biomedical AI"
+   ],
+   "summary": "This paper explores data-driven methods for supporting healthcare research and clinical information management, focusing on data quality, responsible interpretation, and evaluation with anonymized or synthetic records. It emphasizes computational outputs should support, not replace, professional judgement and reproducibility across datasets."
+  },
+  "P036": {
+   "sig": "0390b85dc15f5519",
+   "tags": [
+    "Data Mining and Recommender Systems"
+   ],
+   "summary": "This study analyzes environmental data to understand climate patterns, covering data collection, temporal variation, uncertainty, and communication methods. It emphasizes transparent analysis, reproducibility, and cautious comparison across observational datasets. The paper discusses from datasets and recommends evaluation of data sources."
+  },
+  "P037": {
+   "sig": "8de5248ececb024d",
+   "tags": [
+    "Machine Learning Methods",
+    "AI Ethics and Fairness"
+   ],
+   "summary": "This study examines artificial intelligence methods for decision support in complex information systems, comparing model-assisted workflows with conventional approaches, evaluating reliability using a structured dataset, and discussing transparency, efficiency, and responsible deployment as a methodological demonstration in future applications today."
+  },
+  "P038": {
+   "sig": "8d96cb0667e5b4e9",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This study examines machine learning methods for predictive analysis with structured data, comparing model behavior across evaluation settings. It highlights data quality and validation importance, discusses limitations affecting generalization, and serves as a methodological demonstration rather than a universal claim."
+  },
+  "P039": {
+   "sig": "de5151fd1c91ee8a",
+   "tags": [
+    "Natural Language Processing"
+   ],
+   "summary": "This study investigates natural language processing methods for extracting meaning from text collections, evaluating text representation and classification workflows, addressing ambiguity and context, discussing how language technology can support information access and analysis as a methodological demonstration in future research."
+  },
+  "P040": {
+   "sig": "821446558323829f",
+   "tags": [
+    "Security and Privacy"
+   ],
+   "summary": "This study analyses cybersecurity practices for identifying and reducing risks in digital systems. It examines threat indicators, protective controls, and evaluation procedures, while discussing usability, privacy, and the need for continuous monitoring in changing environments to ensure ongoing security integrity."
+  },
+  "P041": {
+   "sig": "8d107c2f32b3f978",
+   "tags": [
+    "Healthcare and Biomedical AI"
+   ],
+   "summary": "This study examines data-driven methods for healthcare research and clinical information management, focusing on data quality, responsible interpretation, and evaluation using anonymized or synthetic records. It emphasizes that computational outputs should support, not replace, professional judgment in clinical practice today."
+  },
+  "P042": {
+   "sig": "9a1c469db5e1c6ac",
+   "tags": [
+    "Data Mining and Recommender Systems"
+   ],
+   "summary": "This study analyzes environmental data to understand climate patterns, covering data collection, temporal variation, uncertainty, and communication methods. It emphasizes transparent analysis and acknowledges limits of conclusions from observational datasets, serving as a methodological demonstration for future research efforts globally."
+  },
+  "P043": {
+   "sig": "4d69408b476fa088",
+   "tags": [
+    "Machine Learning Methods",
+    "AI Ethics and Fairness"
+   ],
+   "summary": "The study examines AI methods for decision support in complex information systems, comparing model-assisted workflows with conventional approaches. It evaluates reliability using a structured dataset and discusses transparency, efficiency, responsible deployment, and limitations in sampling, measurement, and interpretation of performance."
+  },
+  "P044": {
+   "sig": "cecbd715523df71c",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This paper investigates machine learning methods for predictive analysis using structured experimental data. It compares model behaviour across evaluation settings, reports the importance of data quality and validation, and discusses limitations that affect generalization to new observations in future studies."
+  },
+  "P045": {
+   "sig": "4a680f0758bf1e83",
+   "tags": [
+    "Natural Language Processing"
+   ],
+   "summary": "This research explores language processing techniques for extracting meaning from text collections. It evaluates representation and classification workflows, considers ambiguity and context, and discusses how technology supports information access and analysis. It identifies limitations related to sampling, measurement, and interpretation."
+  },
+  "P046": {
+   "sig": "1bbc207906b6ae43",
+   "tags": [
+    "Security and Privacy"
+   ],
+   "summary": "This study analyses cybersecurity practices for identifying and reducing risks in systems. It examines threat indicators, protective controls, and evaluation procedures, while discussing usability, privacy, and the need for monitoring. The paper identifies limitations related to sampling, interpretation in practice."
+  },
+  "P047": {
+   "sig": "2e7ba19dbe3ae0d0",
+   "tags": [
+    "Healthcare and Biomedical AI"
+   ],
+   "summary": "This paper explores data-driven methods for supporting healthcare research and clinical information management, focusing on quality, interpretation, and evaluation with anonymized or synthetic records, emphasizing computational outputs should support rather than replace judgement, and noting sampling, measurement, and interpretation limitations."
+  },
+  "P048": {
+   "sig": "431cdf24486fa63e",
+   "tags": [
+    "Data Mining and Recommender Systems"
+   ],
+   "summary": "This study analyzes environmental data to understand climate patterns, covering data collection, temporal variation, uncertainty, and communication of findings. It emphasizes transparent analysis, acknowledges sampling and measurement limitations, and discusses interpretation constraints of observational datasets in the study context of."
+  },
+  "P049": {
+   "sig": "510dcfcc65c75ed1",
+   "tags": [
+    "Machine Learning Methods",
+    "AI Ethics and Fairness"
+   ],
+   "summary": "This study examines artificial intelligence methods for decision support in complex information systems, comparing model-assisted workflows with conventional approaches, evaluating reliability with a structured dataset, and discussing transparency, efficiency, and responsible deployment, emphasizing transparent reporting and validation in future study."
+  },
+  "P050": {
+   "sig": "b32617172a5206a6",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This study examines machine learning methods for predictive analysis with structured data, comparing model behavior across evaluation settings, highlighting data quality and validation importance, and discussing limitations affecting generalization, while emphasizing transparent reporting and future validation in future research efforts."
+  },
+  "P051": {
+   "sig": "7a1f7421c7f33689",
+   "tags": [
+    "Natural Language Processing"
+   ],
+   "summary": "This study investigates natural language processing methods for extracting meaning from text collections. It evaluates text representation and classification workflows, addresses ambiguity and context, and discusses how language technology can support information access and analysis, emphasizing transparent reporting and validation."
+  },
+  "P052": {
+   "sig": "4176b978e5186e6b",
+   "tags": [
+    "Security and Privacy"
+   ],
+   "summary": "This study analyzes cybersecurity practices for identifying and reducing risks in digital systems. It examines threat indicators, protective controls, and evaluation procedures, discussing usability, privacy, and continuous monitoring in changing environments. The discussion emphasizes transparent reporting and future validation needs."
+  },
+  "P053": {
+   "sig": "b7cb65676c809686",
+   "tags": [
+    "Healthcare and Biomedical AI"
+   ],
+   "summary": "This paper explores data-driven methods for supporting healthcare research and clinical information management, focusing on data quality, responsible interpretation, and evaluation with anonymized or synthetic records, emphasizing transparent reporting and future validation in future studies to ensure reliability and trustworthiness."
+  },
+  "P054": {
+   "sig": "6f53f6a0b02e5748",
+   "tags": [
+    "Data Mining and Recommender Systems"
+   ],
+   "summary": "This study analyzes environmental data to understand climate patterns, covering data collection, temporal variation, uncertainty, and communication of results. It stresses transparent analysis, acknowledges observational limits, and calls for further validation in future research to improve modeling and policy decisions."
+  },
+  "LONG001": {
+   "sig": "c61d208442c9b373",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This study examines machine learning methods for predicting crop yield using environmental and agricultural data. It evaluates multiple models, compares performance metrics, and explores how rainfall, temperature, soil, and farming practices influence predictions across different regions and seasons to improve."
+  },
+  "TEST003": {
+   "sig": "f62a62e05b3c0dda",
+   "tags": [
+    "Machine Learning Methods"
+   ],
+   "summary": "This paper presents a machine learning approach for predicting student academic performance using attendance, internal marks, and previous examination results. The model analyzes student data, identifies patterns, and compares classification algorithms to evaluate prediction accuracy in educational institutions to support."
+  },
+  "TEST001": {
+   "sig": "6c287c6ee96291ad",
+   "tags": [
+    "Other"
+   ],
+   "summary": "This research investigates ancient maritime trade routes through underwater archaeological discoveries, examining shipwrecks, submerged ports, pottery, and trade materials to understand how ancient civilizations exchanged goods and developed international trade relationships, providing valuable historical context for modern scholars and educators."
+  },
+  "TEST002": {
+   "sig": "8127837d72fb2895",
+   "tags": [
+    "Other"
+   ],
+   "summary": "This study explores urban beekeeping practices, honey production methods, bee colony management, and the challenges of maintaining healthy bee populations in densely populated cities, highlighting environmental impacts, urban planning considerations, and community engagement strategies for sustainable urban ecosystems and economic."
+  }
+ },
+ "errors": {
+  "P055": {
+   "message": "Groq rate limit reached. Groq asks you to wait 864 seconds. Try again later.",
+   "attempts": 1
+  },
+  "P056": {
+   "message": "Groq rate limit reached. Groq asks you to wait 864 seconds. Try again later.",
+   "attempts": 1
+  },
+  "P057": {
+   "message": "Groq rate limit reached. Groq asks you to wait 864 seconds. Try again later.",
+   "attempts": 1
+  },
+  "P058": {
+   "message": "Groq rate limit reached. Groq asks you to wait 864 seconds. Try again later.",
+   "attempts": 1
+  },
+  "P059": {
+   "message": "Groq rate limit reached. Groq asks you to wait 864 seconds. Try again later.",
+   "attempts": 1
+  }
+ }
+}

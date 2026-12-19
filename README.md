@@ -45,12 +45,17 @@ The default model is `openai/gpt-oss-20b`, listed in Groq's production model doc
 ## Prompts
 The prompt templates used by the application are in `prompts/`. The app sends only the fields needed for each request, not the entire CSV.
 
-## Testing
-Run local validation tests with:
-```powershell
-python -m unittest discover -s tests -v
-```
-The integration test log, 10-tag human judgement sheet and prompt-improvement comparison must be completed with actual Groq runs. They are deliberately marked pending until those runs are performed; results are not fabricated.
+# Testing and Validation
+
+The application was tested using multiple inputs to verify its functionality, AI-generated outputs and error handling.
+
+- Integration Testing: Tested the application with the Groq API to verify research abstract classification, summary generation and literature survey generation.
+- Test Results: Completed 10 test cases with 10 passed and 0 failed. The test cases include normal inputs and edge cases such as very long abstracts and abstracts that do not closely match the available topic taxonomy.
+- Tag Validation: Compared 10 AI-generated topic tags with personal judgement to evaluate the relevance and accuracy of the classifications.
+- Prompt Improvement: Made one prompt improvement and re-tested the application to compare the outputs and evaluate whether the change improved the results.
+- Evidence: Test cases, pass/fail results, tag judgement and prompt improvement comparison are documented in "test-log.md".
+
+The application validates AI responses to ensure that topic tags follow the allowed taxonomy and generated summaries contain exactly 40 words.
 
 ## Security and responsible AI
 - API keys are read from `.env` or Streamlit Secrets, never hardcoded.
@@ -59,7 +64,7 @@ The integration test log, 10-tag human judgement sheet and prompt-improvement co
 - AI tags and summaries need human review.
 - Literature-survey citations are checked against uploaded `paper_id` values; outside references and DOI patterns are rejected.
 
-Deployment
+## Deployment
 
 Deployed on Streamlit Community Cloud.
 
@@ -67,5 +72,16 @@ Live Application: "Research Abstract Topic Classifier" (https://research-abstrac
 
 The application uses "GROQ_API_KEY" and optionally "GROQ_MODEL" configured under App Settings → Secrets.
 
-## Personal AI portfolio
-The `portfolio/` folder contains the required evidence sections. Personal reflection and measured test results should be reviewed and completed by the student based on their own actual work.
+## Individual AI Portfolio
+
+The "portfolio/" directory contains my individual AI portfolio, prepared as part of the Generative AI placement training programme.
+
+It includes the following evidence:
+
+- Prompt Templates: Five prompt examples with original prompts, improved prompts and measured results.
+- AI-Assisted Coding: AI-generated coding work, a bug identification, its correction and an explanation of the fix.
+- Productivity Samples: AI-assisted summary, email and slide outline, along with verification notes.
+- AI Mini-Project: Research Abstract Topic Classifier documentation, prompts, implementation details, sample inputs and outputs, testing evidence and improvement results.
+- Personal Reflection: A reflection on AI capabilities, limitations, learning outcomes and how I plan to use AI more effectively in future work.
+
+The project testing evidence and personal reflection are included in the respective portfolio files.

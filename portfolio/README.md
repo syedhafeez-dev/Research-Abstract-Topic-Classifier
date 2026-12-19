@@ -21,11 +21,12 @@ Portfolio Contents
 
 The following folders contain the work completed as part of this AI portfolio.
 
-1. "Prompt Templates" (1-prompt-templates/) – Prompt examples, improvements and comparisons.
-2. "AI Coding" (2-ai-coding/) – AI-assisted coding activities and bug-fix explanations.
-3. "Productivity Samples" (3-productivity/) – AI-assisted email, summary and presentation outline examples.
-4. "AI Mini-Project" (4-ai-mini-project/) – Research Abstract Topic Classifier application, project documentation and evidence.
-5. "Project Reflection" (5-reflection.md) – Personal learning experience, challenges faced and improvements identified.
+1. [Prompt Templates](./1-prompt-templates/)
+2. [AI Coding](./2-ai-coding/)
+3. [Productivity Samples](./3-productivity/)
+4. [AI Mini-Project](./4-ai-mini-project/)
+5. [Project Reflection](./5-reflection.md)
+  
 
 Featured Mini-Project
 

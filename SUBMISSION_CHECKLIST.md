@@ -29,4 +29,4 @@
 - [✓] Mini-project workflow, prompts, code, sample input/output, tests, failures and improvement evidence
 - [✓] Reflection on strengths, failures, learning and next steps
 
-Items involving actual API execution, personal judgement, screenshots, GitHub and deployment must be completed by the student; they are not claimed as done in this ZIP.
+

@@ -37,7 +37,7 @@ Technologies Used: Python, Streamlit, Pandas and Groq API.
 
 Repository
 
-GitHub Repository URL: https://github.com/syedhafeez-dev/my-ai-portfolio.git
+GitHub Repository URL: https://github.com/syedhafeez-dev/Research-Abstract-Topic-Classifier.git
 
 ---
 

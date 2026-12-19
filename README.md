@@ -59,8 +59,13 @@ The integration test log, 10-tag human judgement sheet and prompt-improvement co
 - AI tags and summaries need human review.
 - Literature-survey citations are checked against uploaded `paper_id` values; outside references and DOI patterns are rejected.
 
-## Deployment
-Deploy on Streamlit Community Cloud by selecting this repository and `app.py`. Add `GROQ_API_KEY` and optionally `GROQ_MODEL` under App Settings → Secrets. Add the public app URL here after deployment.
+Deployment
+
+Deployed on Streamlit Community Cloud.
+
+Live Application: "Research Abstract Topic Classifier" (https://research-abstract-topic-classifier-8dugxzqlo7ujrytg2yhtpt.streamlit.app/)
+
+The application uses "GROQ_API_KEY" and optionally "GROQ_MODEL" configured under App Settings → Secrets.
 
 ## Personal AI portfolio
 The `portfolio/` folder contains the required evidence sections. Personal reflection and measured test results should be reviewed and completed by the student based on their own actual work.

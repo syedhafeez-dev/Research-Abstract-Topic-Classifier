@@ -1,0 +1,45 @@
+Privacy and Grounding Guidelines
+
+1. Objective
+
+To ensure that the Research Abstract Topic Classifier uses only the information supplied in the uploaded CSV records and avoids unsupported claims, fabricated references, and unnecessary exposure of personal or confidential information.
+
+2. Data Usage Restrictions
+
+- Use only the uploaded CSV records provided in the current request.
+- Do not use outside sources or external information.
+- Do not use personal data or confidential information.
+- Do not introduce facts that are not explicitly supported by the supplied records.
+- Use only the information required to perform the selected research task.
+
+3. Source Grounding
+
+- Every research-related claim must be supported by the supplied CSV records.
+- If the supplied records do not support a claim, state that the available data is insufficient.
+- Do not assume missing information or make unsupported interpretations.
+- Use the original abstract as the primary source for paper-specific information.
+
+4. Citation Rules
+
+- Cite only paper_id values present in the supplied CSV records.
+- Use the exact paper_id values when referencing individual papers.
+- Never invent authors, DOIs, titles, publication details, or references.
+- Do not create citations for papers that are not included in the uploaded dataset.
+- Ensure that every paper-specific citation refers to a relevant supplied record.
+
+5. Privacy and Confidentiality
+
+- Do not disclose or reproduce personal or confidential information.
+- Do not use information from unrelated files or external datasets.
+- Process only the supplied research-paper information necessary for the requested task.
+- Avoid including unnecessary sensitive information in generated summaries or literature surveys.
+
+6. Handling Insufficient Information
+
+When the supplied CSV records do not contain enough information to support a requested claim or useful literature synthesis, clearly state that the available data is insufficient.
+
+Do not fill information gaps with assumptions, fabricated research findings, or external references.
+
+7. Conclusion
+
+These guidelines ensure that the application maintains source-grounded outputs, respects data privacy, and avoids fabricated research information. Restricting responses to supplied CSV records improves traceability and helps maintain the reliability and integrity of generated research summaries and literature surveys.

@@ -1,0 +1,50 @@
+Test Cases and Validation Criteria
+
+Objective
+
+To verify the correctness, reliability, and source-grounding of the Research Abstract Topic Classifier application using systematic test cases.
+
+1. Topic Tag Validation
+
+- Verify that the generated output contains between 1 and 3 topic tags.
+- Ensure every generated tag exactly matches one of the allowed taxonomy labels.
+- Reject invalid or unrelated topic labels.
+- Verify that "Other" is selected only when it is included in the allowed taxonomy and no suitable topic matches.
+
+2. Summary Validation
+
+- Verify that every generated summary contains exactly 40 words.
+- Ensure the summary is written in clear and understandable language.
+- Check that the summary contains only information supported by the original abstract.
+- Ensure that unsupported results, statistics, and author details are not introduced.
+
+3. Literature Survey Validation
+
+- Verify that the literature survey uses only the supplied uploaded CSV records.
+- Check that every cited paper ID exists in the uploaded CSV.
+- Ensure citations are written using the exact paper_id values in square brackets.
+- Verify that paper-specific claims are supported by the corresponding abstracts.
+- Ensure that unsupported papers, authors, venues, DOIs, and external references are not introduced.
+
+4. Test Execution and Result Recording
+
+Each test must be executed using the application. Record the actual generated output and its corresponding PASS or FAIL status.
+
+The following validation checks must be applied:
+
+1. Tags count is between 1 and 3.
+2. Every tag exactly matches an allowed taxonomy label.
+3. Summary contains exactly 40 words.
+4. Summary is faithful to the original abstract.
+5. Literature survey cites only paper_id values present in the uploaded CSV.
+6. No DOI or outside reference is fabricated.
+
+5. Result Evaluation
+
+A test is marked PASS only when its expected validation conditions are satisfied. If any required condition fails, the test must be marked FAIL.
+
+Actual application outputs and test results must be retained as testing evidence. Results must reflect the application execution without fabricated values or assumed success.
+
+Conclusion
+
+These test cases provide a systematic approach to validating topic classification, summary generation, literature survey citations, and source-grounded responses. They help ensure that the application follows its defined requirements and produces reliable research-related outputs.

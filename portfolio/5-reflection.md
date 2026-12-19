@@ -1,15 +1,21 @@
-# Reflection — draft to personalise
+#Project Reflection
 
-## What AI did well
-AI assistance helped me plan the workflow, draft Python code and explain how the Streamlit interface, Pandas data handling and Groq API fit together.
+What AI Did Well
 
-## Where it failed
-An earlier model configuration produced a Groq 404 error. Some generated summaries also failed the exact 40-word validation, and API rate limits interrupted processing.
+AI assistance helped me understand the project requirements, plan the application workflow and develop the Python code. It also helped me understand how Streamlit, Pandas and the Groq API work together. AI support made it easier to organise research abstracts, generate topic classifications and create short summaries.
 
-## What I learned
-I learned to check API model availability, keep API keys outside source code, validate model output with Python, check citations against the uploaded dataset and preserve completed work when an API limit is reached.
+Where AI Failed
 
-## What I will do differently
-I will test a small number of records first, check the error log, then process the full dataset. I will verify generated summaries and tags rather than assuming every AI response is correct.
+During development, an earlier model configuration caused a Groq 404 error. Some AI-generated summaries did not meet the exact 40-word requirement. API rate limits also interrupted the processing of research papers. These issues showed me that AI-generated results and configurations cannot always be relied upon without verification.
 
-**Before submission:** Edit this draft so it accurately reflects your own experience and what you personally understand.
+What I Learned
+
+Through this project, I learned how to check API model availability, store API keys securely outside the source code and validate AI-generated responses using Python. I also understood the importance of checking generated classifications and summaries against the uploaded research data. Additionally, I learned to handle API errors and preserve completed work when processing is interrupted.
+
+What I Will Do Differently
+
+In future projects, I will first test the application with a small number of records before processing the complete dataset. I will check error messages and logs to identify problems early. I will also verify the generated topic classifications and summaries instead of assuming that every AI response is correct. This approach will help me build more reliable applications and improve my problem-solving skills.
+
+Conclusion
+
+This project helped me gain practical experience in developing an AI-powered application using Python, Streamlit, Pandas and the Groq API. I learned that AI is a useful development assistant, but its outputs must be tested, validated and reviewed before being used in an application.

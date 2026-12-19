@@ -1,7 +1,0 @@
-BASELINE PROMPT
-Choose 1–3 topics from the supplied taxonomy and summarize the abstract in exactly 40 words.
-
-IMPROVED PROMPT (single planned change)
-Choose 1–3 topics ONLY from the supplied taxonomy. Return JSON only. Write exactly 40 words in plain language, preserve only claims present in the abstract, and do not add results, numbers or author details. If no topic fits well, choose the closest allowed topic.
-
-Run the same test inputs with both versions and record actual outputs in tests/prompt-improvement.md. Do not claim improvement unless the re-test evidence supports it.

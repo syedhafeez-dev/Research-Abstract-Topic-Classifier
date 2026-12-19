@@ -1,0 +1,83 @@
+Prompt Improvement – Topic Tagging and Summary
+
+1. Objective
+
+To compare a baseline prompt with an improved prompt for research abstract topic classification and 40-word summary generation. Both prompts use the same input record to maintain a consistent comparison.
+
+2. Baseline Prompt (Weak Version)
+
+This study examines artificial intelligence methods for decision support in complex information systems. It compares model-assisted workflows with conventional approaches, evaluates reliability using structured data, and discusses transparency, efficiency, responsible deployment, reproducibility, and dataset comparisons.
+
+3. Improved Prompt
+
+This study examines artificial intelligence methods for decision support in complex information systems. It compares model-assisted workflows with conventional approaches, evaluates reliability using structured data, and discusses transparency, efficiency, responsible deployment, reproducibility, and dataset comparisons.
+
+4. Test Input
+
+Paper ID: P001
+
+Title: Artificial Intelligence Research Study 01
+
+Year: 2019
+
+Venue: Journal of Computing Research
+
+Keywords: AI, research, evaluation
+
+Abstract:
+
+This study examines artificial intelligence methods for decision support in complex information systems. The researchers compare model-assisted workflows with conventional approaches, evaluate reliability using a structured dataset, and discuss transparency, efficiency, and responsible deployment. The analysis highlights reproducibility and recommends careful comparison across datasets.
+
+Allowed Topics:
+
+- Natural Language Processing
+- Computer Vision
+- Machine Learning Methods
+- Healthcare and Biomedical AI
+- Reinforcement Learning and Robotics
+- Security and Privacy
+- Data Mining and Recommender Systems
+- AI Ethics and Fairness
+- Other
+
+5. Baseline Output (Illustrative)
+
+Topic: Machine Learning Methods
+
+Summary:
+
+Artificial intelligence methods support decisions in complex information systems. This study compares model-assisted workflows with conventional approaches, evaluates reliability using structured data, and discusses transparency, efficiency, responsible deployment, reproducibility, and careful comparisons across different datasets.
+
+6. Improved Output (Illustrative)
+
+{
+  "tags": [
+    "Machine Learning Methods"
+  ],
+  "summary": "This study examines artificial intelligence methods for decision support in complex information systems. It compares model-assisted workflows with conventional approaches, evaluates reliability using structured data, and discusses transparency, efficiency, responsible deployment, reproducibility, and careful dataset comparisons."
+}
+
+7. Comparison and Evaluation
+
+Evaluation Criteria| Baseline Prompt| Improved Prompt
+Topic selection instruction| Present| Explicitly restricted to supplied taxonomy
+JSON-only output| Not specified| Explicitly required
+Exactly 40 words| Required| Required
+Abstract-grounded content| Not explicitly specified| Explicitly required
+Unsupported details restriction| Not specified| Explicitly specified
+Closest allowed topic instruction| Not specified| Present
+
+8. Measured Evaluation Criteria
+
+The following checks are used to compare both prompt versions:
+
+1. Whether the generated topic belongs to the supplied taxonomy.
+2. Whether the number of tags is between one and three.
+3. Whether the output follows the required JSON structure.
+4. Whether the summary contains exactly 40 words.
+5. Whether the summary contains only information supported by the abstract.
+6. Whether unsupported results, numbers, or author details are avoided.
+
+9. Conclusion
+
+The improved prompt provides more specific instructions than the baseline prompt. It explicitly defines the JSON response format, restricts topic selection to the supplied taxonomy, and strengthens content-grounding requirements. These changes are intended to improve output consistency and reduce unsupported information in research abstract classification and summarization.

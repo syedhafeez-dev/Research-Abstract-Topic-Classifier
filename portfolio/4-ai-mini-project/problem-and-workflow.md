@@ -1,17 +1,34 @@
-# Problem statement and workflow
+Problem Statement and Workflow
 
-## Problem
-Students and researchers need a faster way to organise research abstracts by topic and prepare an initial literature-survey paragraph.
+Research Abstract Topic Classifier
 
-## Workflow
-1. Upload a CSV with `paper_id`, `title`, `year`, `venue`, `abstract` and `keywords`.
-2. Validate required columns, unique paper IDs, non-empty abstracts and numeric years.
-3. Calculate year and venue counts using pandas.
-4. Send one paper record at a time to Groq.
-5. Validate that 1–3 returned tags belong to the allowed taxonomy and the summary has exactly 40 words.
-6. Retain completed records and resume after a rate-limit pause.
-7. Display filtered tagged papers and topic trends.
-8. Generate a survey paragraph for one selected topic and validate every citation against uploaded paper IDs.
+1. Problem Statement
 
-## Limitations
-The included 60-row dataset is synthetic. Groq access, model availability and rate limits depend on the API account. AI outputs require human review.
+Research students and researchers often need to review and organise large numbers of research-paper abstracts. Manually classifying abstracts by topic and preparing an initial literature-survey paragraph can be time-consuming.
+
+The Research Abstract Topic Classifier provides an AI-powered solution to simplify this process. It classifies research abstracts using predefined topic categories, generates concise plain-language summaries and prepares a literature-survey paragraph based on the uploaded research-paper dataset.
+
+2. Application Workflow
+
+1. CSV Upload: Upload a CSV file containing the columns "paper_id", "title", "year", "venue", "abstract" and "keywords".
+
+2. Dataset Validation: Validate the required columns, unique paper IDs, non-empty abstracts and numeric publication years.
+
+3. Data Analysis: Use Pandas to calculate year-wise and venue-wise research-paper counts.
+
+4. AI Processing: Send individual research-paper records to the Groq API for topic classification and summary generation.
+
+5. Output Validation: Check that each paper receives 1–3 topic tags from the predefined taxonomy and that its generated summary contains exactly 40 words.
+
+6. Rate-Limit Handling: Retain completed records and support continuation after API rate-limit pauses.
+
+7. Results Display: Display classified research papers with filtering options and a topic trend chart.
+
+8. Literature Survey Generation: Generate a literature-survey paragraph for a selected topic and validate every cited paper ID against the uploaded dataset.
+
+3. Project Limitations
+
+- The included 60-row sample dataset contains synthetic research-paper records.
+- Groq API access and model availability depend on the API account and selected model.
+- API rate limits may affect processing time.
+- AI-generated topic tags, summaries and literature-survey content require human review to ensure accuracy and relevance.

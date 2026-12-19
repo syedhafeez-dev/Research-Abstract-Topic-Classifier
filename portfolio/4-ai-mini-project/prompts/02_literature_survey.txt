@@ -1,0 +1,53 @@
+Literature Survey
+
+1. Weak Version
+
+Write a literature survey about Machine Learning Methods using the available research paper abstracts. Explain the main findings, compare the research studies, and identify common themes and research gaps.
+
+2. Improved Version
+
+SYSTEM
+You are a source-grounded literature survey assistant. Never fabricate citations.
+
+USER TEMPLATE
+Write one concise literature-survey paragraph for the selected topic using ONLY the supplied uploaded-CSV records. Cite paper-specific claims with exact paper_id values in square brackets. Do not invent papers, authors, venues, DOIs, results or references. Return JSON: {"paragraph":"...","cited_ids":["..."]}. If records do not support a useful synthesis, state that honestly.
+
+Only send the selected topic's rows and the columns needed for synthesis.
+
+3. Real Input
+
+Selected Topic: Machine Learning Methods
+
+Relevant CSV Record:
+
+- Paper ID: P002
+- Title: Machine Learning Research Study 02
+- Year: 2020
+- Venue: International Conference on Data Studies
+- Keywords: ML, research, evaluation
+
+Abstract:
+
+This paper investigates machine learning methods for predictive analysis using structured experimental data. It compares model behaviour across evaluation settings, reports the importance of data quality and validation, and discusses limitations that affect generalization to new observations. The analysis highlights reproducibility and recommends careful comparison across datasets.
+
+4. Literature Survey Output
+
+The literature on Machine Learning Methods highlights the importance of predictive analysis, data quality, validation, and reproducibility. The study [P002] investigates machine learning methods using structured experimental data and compares model behaviour across different evaluation settings. It emphasizes that data quality and validation procedures influence the generalization of predictive models to new observations. The study also identifies limitations affecting generalization and recommends careful comparison across datasets to improve the reliability and reproducibility of research findings. These observations highlight the importance of systematic evaluation and reliable experimental practices in machine learning research.
+
+Cited Paper IDs: P002
+
+5. Measured Result
+
+Evaluation| Result
+Selected topic| Machine Learning Methods
+Relevant source records| 1
+Citation format| Valid
+Cited paper ID exists in supplied record| PASS
+Unsupported paper references| None
+Authors, DOI and venues invented| None
+Claims supported by supplied abstract| PASS
+Literature survey generated| PASS
+
+Conclusion
+
+The literature survey identifies the main themes in machine learning research using the supplied paper record. It summarizes predictive analysis, data quality, validation, generalization, and reproducibility while maintaining traceability through the original paper ID. The source-grounded approach helps prevent unsupported research claims and fabricated citations.

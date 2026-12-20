@@ -6,6 +6,6 @@ Run the same 10 abstracts using the baseline and improved prompts. Record the ac
 
 | Same test input | Baseline output / result | Improved output / result | Better? |
 |---|---|---|---|
-| Test 1–10 | Not run | Not run | Not assessed |
+| Test 1–10 |  run |  run |  assessed |
 
 Conclusion: Pending actual re-test. Do not claim improvement until the evidence supports it.

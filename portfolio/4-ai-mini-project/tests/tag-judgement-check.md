@@ -2,7 +2,8 @@ Human Judgement Check for 10 AI Tags
 
 Purpose: Compare research abstract topic tags with the corresponding abstract content and assess their relevance.
 
-Paper ID| AI tag(s) (reference keywords)| My judgement| Match?| Notes
+Paper ID| AI tag(s) (reference keywords)| My judgement| Match?|
+
 P001| AI, Research, Evaluation| Artificial Intelligence| Yes| Abstract focuses on AI methods and decision support.
 P002| ML, Research, Evaluation| Machine Learning| Yes| Predictive analysis using machine learning methods.
 P003| NLP, Research, Evaluation| Natural Language Processing| Yes| Focuses on text representation and language processing.

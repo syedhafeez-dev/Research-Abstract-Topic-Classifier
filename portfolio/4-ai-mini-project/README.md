@@ -45,4 +45,4 @@ Testing evidence will include:
 
 Verification
 
-All screenshots and test results should represent actual application execution. The evidence will be updated after running the application and completing the pending tests.
+All screenshots and test results should represent actual application execution. 
